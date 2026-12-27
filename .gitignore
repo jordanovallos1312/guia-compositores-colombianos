@@ -1,0 +1,28 @@
+# Secretos y llaves (nunca subir)
+.env
+.env.*
+!.env.example
+keys/
+*.keystore
+*.jks
+keystore.properties
+*.pem
+*.key
+svt.env
+# Dependencias y builds
+node_modules/
+dist/
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+# Pesados
+*.zip
+*.mov
+# Varios
+*.bak
+.DS_Store
+__pycache__/
+.vercel/
+.netlify/
